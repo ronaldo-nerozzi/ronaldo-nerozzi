@@ -47,7 +47,9 @@ Acredito que dados bem interpretados geram decisões melhores. Estou aqui para a
 
 ## 🎓 Formação
 
-- 🎓 **Tecnólogo em Inteligência Artificial** — Uninove *(Bacharelado/terminando)*
+- 🎓 **Tecnólogo em Inteligência Artificial** — Uninove *(certificado/Concluido)*
+-    **MBA Gestão Empresarial -FMU**
+-    Business intelligence -PowerBI - DIO (certificado/Concluído)
 - 📜 **Técnico em Administração, Gestão e Finanças** —  *(certidicado/concluído)*
 
 ---
