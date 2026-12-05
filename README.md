@@ -9,7 +9,7 @@
 ## Sobre mim
 
 Profissional em transição de carreira para a área de Tecnologia da Informação, com foco em **análise de dados, BI,machine learning , Deep learning e Inteligência Artificial**. 
-Bacharelado em Tecnólogo em IA pela **Uninove** e me dedico profundamente na lógica da programacao e AI . Estou amando o aprendizado prático em Projetos como:
+Graduação em Tecnólogo em IA pela **Uninove** e me dedico profundamente na lógica da programacao e AI . Estou amando o aprendizado prático em Projetos como:
 -Análise Financeira Completa
 -SQL
 -Consultas e exploração dos dados — linguagen de programação -Python -
