@@ -9,13 +9,14 @@
 ## Sobre mim
 
 Profissional em transição de carreira para a área de Tecnologia da Informação, com foco em **análise de dados, BI,machine learning , Deep learning e Inteligência Artificial**. 
-Graduação em Tecnólogo em IA pela **Uninove** e me dedico profundamente na lógica da programacao e AI . Estou amando o aprendizado prático em Projetos como:
+Graduado em Tecnólogo em IA pela **Uninove** e me dedico profundamente na lógica da programacao e no aprendizado prático em Projetos como:
 -Análise Financeira Completa
 -SQL
 -Consultas e exploração dos dados — linguagen de programação -Python -
 - Limpeza e análise exploratória de Dados
 -Power BI -  Dashboard.
 - Deep learning CNNs -RNNs - GANs 
+MBA - Gestão Empresarial -FMU (cursando)
 
 Tenho background de cursos em **administração, gestão e finanças** (diploma), autodidata em conhecimento avançado em Audio-visual e experiência como professor de violao por mais de 15 anos — o que me deu forte capacidade de comunicação, didática e resolução de problemas.
 
